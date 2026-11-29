@@ -80,7 +80,13 @@ Project documentation and workflow implementation are being organised for demons
 - Advanced predictive budget recommendations.
 - Integration with additional marketing platforms.
 
----
+  🎥 Project Demonstration
+
+Watch the BizGrow AI – Marketing & Budget Intelligence project demonstration.
+
+https://github.com/Bhakti1904/Bizgrow-ai-marketing-budget-intelligence/commit/5e618dbe4b6b96bbca151890085930489df6e050---
+
+This demonstration showcases the project's workflow automation, marketing performance analysis and AI-assisted budget intelligence.
 
 **Built by:** Bhakti Solanki
 
